@@ -14,7 +14,7 @@
  "family": "lifted-product",
  "construction": "group SL(2,3) × C_5 (order 120), protograph shapes (1,2) × (1,2)",
  "origin": "sce",
- "provenance": "agentic SCE line (gpt-6.1-sol with tools, stateful), weight 9, rate 0.2, shapes (1,2) × (1,2) frozen, size cap 650, replicate 1 (2026-10-27/28), child 15, slot 0; archive 3f283080ae7c63ce; program family r020_sl23xc5_12x12_phase_units_fullcss_v15",
+ "provenance": "agentic SCE line (gpt-6.1-sol), weight 9, rate 0.2, shapes (1,2) × (1,2) frozen, size cap 650, replicate 1 (2026-10-27/28), child 15, slot 0; archive 3f283080ae7c63ce; program family r020_sl23xc5_12x12_phase_units_fullcss_v15",
  "citation": "arXiv:2606.24808",
  "evidence": {
   "kind": "certificate",

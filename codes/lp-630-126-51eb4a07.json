@@ -14,7 +14,7 @@
  "family": "lifted-product",
  "construction": "group C_7 ⋊ C_18 (order 126), protograph shapes (1,2) × (1,2)",
  "origin": "sce",
- "provenance": "agentic SCE line (gpt-6.1-sol with tools, stateful), weight 9, rate 0.2, shapes (1,2) × (1,2) frozen, size cap 650, replicate 1 (2026-10-27/28), child 4, slot 1; archive 51eb4a07203cf953; program family r020_c7sdc18_12x12_deep_bank_css_v4",
+ "provenance": "agentic SCE line (gpt-6.1-sol), weight 9, rate 0.2, shapes (1,2) × (1,2) frozen, size cap 650, replicate 1 (2026-10-27/28), child 4, slot 1; archive 51eb4a07203cf953; program family r020_c7sdc18_12x12_deep_bank_css_v4",
  "citation": "arXiv:2606.24808",
  "evidence": {
   "kind": "certificate",
